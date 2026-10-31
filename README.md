@@ -1,212 +1,238 @@
-<h1 align="center">SK ASIF RAHEMAN</h1>
+# SK ASIF RAHEMAN
 
-<h3 align="center">Cloud & DevOps Engineer | AWS | Terraform | Linux</h3>
+### MCA Graduate | AWS Cloud & Infrastructure | Terraform | Linux | Networking | DevOps
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AWS-Cloud-orange?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Cloud" />
-  <img src="https://img.shields.io/badge/Terraform-IaC-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Linux-Working%20Knowledge-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/DevOps-Focus-blue?style=flat-square" alt="DevOps focus" />
-  <img src="https://img.shields.io/badge/Open%20to%20Work-Yes-brightgreen?style=flat-square" alt="Open to work" />
+  <img src="https://img.shields.io/badge/AWS-Cloud%20Infrastructure-orange?style=flat-square&logo=amazonwebservices&logoColor=white" />
+  <img src="https://img.shields.io/badge/Terraform-Infrastructure%20as%20Code-844FBA?style=flat-square&logo=terraform&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-System%20Administration-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Bash-Automation-121011?style=flat-square&logo=gnubash&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-Backend%20Scripting-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Open%20to%20Work-Yes-brightgreen?style=flat-square" />
 </p>
 
 <p align="center">
-  MCA graduate (2026) with hands-on experience building AWS cloud infrastructure,
-  serverless applications, Terraform-based infrastructure, networking architectures,
-  and deployment environments. Currently strengthening Linux, Bash scripting,
-  Docker, Terraform, and CI/CD skills for entry-level Cloud and DevOps roles.
+  MCA graduate with hands-on project experience in AWS cloud infrastructure, Terraform-based provisioning, Linux system administration, cloud networking, server monitoring, and deployment architectures. Focused on building, configuring, automating, and troubleshooting cloud environments through practical implementations.
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/sk-asif-raheman-09a250294/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/asifraheman2002">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-181717?style=flat-square&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-- 🎓 MCA Graduate, 2026
-- ☁️ Focused on **AWS Cloud and DevOps**
-- 🛠️ Hands-on experience with AWS infrastructure and deployment projects
-- 🏗️ Building practical experience with **Terraform, Linux, networking, and CI/CD**
-- 🔧 Currently strengthening **Bash scripting, Docker, Terraform, and AWS operations**
-- 💼 Seeking entry-level roles in **Cloud Engineering, Cloud Support, Application Support, Cloud Operations, and Junior DevOps**
+- 🎓 MCA Graduate (2026).
+- ☁️ Focused on AWS Cloud Infrastructure and Operations.
+- 🏗️ Hands-on experience provisioning cloud infrastructure using Terraform.
+- 🐧 Practical experience with Linux administration, Bash scripting, and server troubleshooting.
+- 🌐 Working with VPC architecture, subnetting, routing, security groups, and private connectivity.
+- 🔍 Building monitoring and troubleshooting solutions using Python, Bash, and AWS CloudWatch.
+- 🔄 Practicing infrastructure automation, application deployment, and CI/CD fundamentals.
 
----
-
-## Featured AWS / DevOps Projects
-
-### ☁️ 1. Secure Full-Stack Serverless Web Application & CI/CD Pipeline
-
-A serverless employee management application built using AWS managed services, with a REST API, serverless backend, database, static frontend hosting, CDN distribution, IAM access control, and GitHub Actions CI/CD.
-
-**Key implementation:**
-
-- Built REST APIs using **API Gateway and AWS Lambda**
-- Used **DynamoDB** for application data
-- Hosted the frontend using **Amazon S3**
-- Distributed the application through **CloudFront**
-- Configured **IAM roles and permissions**
-- Implemented automated deployment using **GitHub Actions**
-- Developed Lambda functions using **Python**
-
-**Technologies:**  
-AWS API Gateway · Lambda · DynamoDB · S3 · CloudFront · IAM · GitHub Actions · Python · HTML · CSS · JavaScript
-
-🔗 **[View Repository](https://github.com/asifraheman2002/secure-serverless-webapp-aws)**
+**Currently seeking entry-level opportunities in AWS Cloud Engineering, Cloud Support, Cloud Operations, Infrastructure Engineering, and Junior DevOps.**
 
 ---
 
-### 🏗️ 2. Automated High-Availability Web Infrastructure using Terraform
+## 🚀 Featured Projects
 
-A Terraform-based AWS infrastructure project that provisions a scalable web environment with networking, EC2, Application Load Balancer, Auto Scaling, security groups, and automated server configuration.
+### 1. Linux Server Monitoring, Hardening & Automated Troubleshooting Platform
 
-**Key implementation:**
+**AWS | Terraform | Ubuntu | Linux | Bash | Python | Flask | Nginx | Gunicorn | CloudWatch**
 
-- Provisioned AWS infrastructure using **Terraform**
-- Created **VPC and public subnets**
-- Configured **Internet Gateway and Route Tables**
-- Deployed EC2 instances using **Launch Templates**
-- Configured an **Application Load Balancer**
-- Implemented **Auto Scaling Groups**
-- Configured **Security Groups**
-- Automated Apache installation and server setup using **User Data**
-- Deployed infrastructure across multiple Availability Zones
+An infrastructure-focused monitoring and troubleshooting platform designed to automate Linux server health checks, expose monitoring information through REST APIs, and provide a centralized web dashboard.
 
-**Technologies:**  
-Terraform · AWS VPC · EC2 · Application Load Balancer · Auto Scaling · Security Groups · Apache · Amazon Linux · Bash
+**Key implementations:**
 
-🔗 **[View Repository](https://github.com/asifraheman2002/terraform-webserver)**
+- Provisioned supporting AWS infrastructure using Terraform.
+- Deployed and configured an Ubuntu Linux server on Amazon EC2.
+- Developed Bash scripts for automated server health checks.
+- Configured systemd services and timers for scheduled execution.
+- Built a Python Flask backend with REST API endpoints.
+- Configured Gunicorn for application serving and Nginx as a reverse proxy.
+- Integrated AWS CloudWatch for centralized monitoring and log visibility.
+- Configured IAM permissions for AWS monitoring operations.
+- Implemented API endpoints for health, metrics, services, alerts, logs, and monitoring events.
+- Investigated and troubleshot Nginx, application service, API, systemd, and IAM-related issues.
 
----
+**Engineering focus:** Linux administration, monitoring, automation, infrastructure provisioning, application troubleshooting, and cloud operations.
 
-### 🔐 3. Secure 3-Tier AWS Network Architecture
-
-Designed a secure three-tier AWS architecture separating presentation, application, and database layers across multiple Availability Zones.
-
-**Architecture includes:**
-
-- Custom **AWS VPC**
-- Public and private subnets
-- Route Tables
-- Internet Gateway
-- Application and database network isolation
-- Layered Security Groups
-- Amazon RDS in private subnets
-- Multi-AZ network design
-- Restricted database access using security-group relationships
-
-**Technologies:**  
-AWS VPC · Subnets · Route Tables · Internet Gateway · Security Groups · RDS · Multi-AZ Architecture · Network Security
-
-🔗 **[View Repository](https://github.com/asifraheman2002/aws-3tier-network-isolation-app)**
-
-
+🔗 **[View Project Repository](https://github.com/asifraheman2002/linux-server-monitoring-automated-troubleshooting-platform)**
 
 ---
 
-### 🔄 4. AWS Blue-Green Deployment with Application Load Balancer
+### 2. AWS VPC Peering — Private Network Connectivity using Terraform
 
-Implemented a Blue-Green deployment architecture using separate Blue and Green environments behind an Application Load Balancer.
+**AWS | Terraform | VPC | EC2 | VPC Peering | Route Tables | Security Groups**
 
-**Key implementation:**
+Implemented a practical AWS networking lab to establish private communication between two separate VPCs using VPC Peering.
 
-- Created separate **Blue and Green environments**
-- Deployed EC2 instances using **Launch Templates**
-- Created separate **Target Groups**
-- Configured an internet-facing **Application Load Balancer**
-- Implemented health-check validation
-- Configured weighted traffic shifting
-- Tested traffic migration from Blue to Green
-- Demonstrated rollback capability
-- Used multiple Availability Zones for high availability
+**Key implementations:**
 
-**Technologies:**  
-AWS EC2 · Application Load Balancer · Target Groups · Launch Templates · Auto Scaling · VPC · Security Groups · Apache · CloudWatch
+- Designed two separate VPCs with non-overlapping CIDR ranges.
+- Deployed a public bastion host and private EC2 instances.
+- Established VPC Peering connectivity.
+- Configured routing in both VPC route tables.
+- Applied Security Group rules for controlled network access.
+- Tested SSH connectivity through the bastion host.
+- Verified forward and reverse ICMP communication using private IP addresses.
+- Performed controlled connectivity failure and recovery testing.
+- Provisioned infrastructure using Terraform.
+- Executed Terraform cleanup after testing.
 
-🔗 **[View Repository](https://github.com/asifraheman2002/aws-blue-green-deployment-alb)**
+**Engineering focus:** VPC networking, private connectivity, routing, network security, infrastructure automation, and troubleshooting.
 
----
-
-## 🧰 What I Work With
-
-### Cloud — AWS
-
-`EC2` `VPC` `S3` `CloudFront` `IAM` `Lambda` `API Gateway` `DynamoDB` `RDS` `ALB` `Auto Scaling`
-
-### Infrastructure & DevOps
-
-`Terraform` `Git` `GitHub` `GitHub Actions` `CI/CD` `Infrastructure as Code`
-
-### Linux & Scripting
-
-`Linux` `Bash` `Python Basics`
-
-### Networking
-
-`TCP/IP` `DNS` `HTTP/HTTPS` `SSH` `CIDR` `Subnets` `Route Tables` `Security Groups`
-
-### Databases & Other Technologies
-
-`SQL` `MySQL` `MongoDB` `Docker` `HTML` `CSS` `JavaScript`
+🔗 **[View Project Repository](https://github.com/asifraheman2002/aws-vpc-peering-lab)**
 
 ---
 
-## 🛠️ Technology Stack
+### 3. Automated High-Availability Web Infrastructure using Terraform
 
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-181717?style=flat-square&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
-</p>
+**AWS | Terraform | VPC | EC2 | Application Load Balancer | Auto Scaling**
+
+Provisioned a scalable AWS web infrastructure using Terraform, with load balancing and automated instance configuration.
+
+**Key implementations:**
+
+- Provisioned AWS resources using Terraform.
+- Created custom VPC and public subnet architecture.
+- Configured Internet Gateway and Route Tables.
+- Deployed EC2 instances using Launch Templates.
+- Configured Application Load Balancer and Target Groups.
+- Implemented Auto Scaling Groups.
+- Configured Security Groups and network access.
+- Automated Apache installation and server configuration using EC2 User Data.
+- Designed deployment across multiple Availability Zones.
+
+**Engineering focus:** Infrastructure as Code, high availability, load balancing, and cloud infrastructure automation.
+
+🔗 **[View Project Repository](https://github.com/asifraheman2002/terraform-webserver)**
+
+---
+
+### 4. Secure Full-Stack Serverless Web Application on AWS
+
+**AWS | Python | Lambda | API Gateway | DynamoDB | S3 | CloudFront | IAM**
+
+Developed a serverless employee management application using AWS managed services, with a static frontend, REST API, serverless backend, and database integration.
+
+**Key implementations:**
+
+- Developed REST API endpoints using Amazon API Gateway.
+- Implemented backend functionality using AWS Lambda and Python.
+- Integrated Amazon DynamoDB for application data storage.
+- Hosted frontend files using Amazon S3.
+- Configured Amazon CloudFront for content distribution.
+- Applied IAM roles and permissions for AWS service access.
+- Tested API responses and investigated DynamoDB permission issues.
+- Worked with GitHub-based source control and deployment workflows.
+
+**Engineering focus:** Serverless architecture, AWS service integration, IAM permissions, API development, and troubleshooting.
+
+🔗 **[View Project Repository](https://github.com/asifraheman2002/secure-serverless-webapp-aws)**
+
+---
+
+### 5. AWS Blue-Green Deployment using Application Load Balancer
+
+**AWS | EC2 | ALB | Target Groups | Launch Templates | Auto Scaling | CloudWatch**
+
+Implemented a Blue-Green deployment architecture to practice controlled application traffic migration between two deployment environments.
+
+**Key implementations:**
+
+- Created separate Blue and Green environments.
+- Deployed EC2 instances using Launch Templates.
+- Configured separate Application Load Balancer Target Groups.
+- Configured ALB health checks.
+- Practiced weighted traffic shifting between environments.
+- Tested deployment validation and rollback scenarios.
+- Used Auto Scaling and multiple Availability Zones in the deployment architecture.
+
+**Engineering focus:** Deployment strategies, load balancing, application availability, and cloud operations.
+
+🔗 **[View Project Repository](https://github.com/asifraheman2002/aws-blue-green-deployment-alb)**
+
+---
+
+### 6. Secure 3-Tier AWS Network Architecture
+
+**AWS | VPC | EC2 | Application Load Balancer | RDS | Subnets | Security Groups**
+
+Designed a segmented AWS network architecture demonstrating separation of presentation, application, and database layers.
+
+**Key implementations:**
+
+- Designed a custom AWS VPC.
+- Created public and private subnet architecture.
+- Configured Internet Gateway and Route Tables.
+- Incorporated EC2 and Application Load Balancer into the architecture.
+- Designed database isolation using Amazon RDS in private subnets.
+- Configured Security Group relationships for controlled communication.
+- Applied network segmentation and access restrictions.
+- Designed the architecture across multiple Availability Zones.
+
+**Engineering focus:** Cloud networking, network isolation, infrastructure security, and multi-tier architecture.
+
+🔗 **[View Project Repository](https://github.com/asifraheman2002/aws-3tier-network-isolation-app)**
+
+---
+
+## 🧰 Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Cloud Platform | AWS EC2, VPC, S3, IAM, CloudFront, Lambda, API Gateway, DynamoDB, RDS, ALB, Auto Scaling, CloudWatch |
+| Infrastructure as Code | Terraform, HCL, Infrastructure Provisioning |
+| Operating Systems | Ubuntu Linux, Linux Administration |
+| Scripting & Programming | Bash, Python, SQL, Java Basics |
+| Networking | TCP/IP, DNS, HTTP/HTTPS, SSH, CIDR, Subnetting, Routing, VPC Peering |
+| DevOps & Version Control | Git, GitHub, GitHub Actions, CI/CD Fundamentals |
+| Web & Application | Flask, Nginx, Gunicorn, HTML, CSS, JavaScript |
+| Databases | MySQL, MongoDB |
+| Containers | Docker Fundamentals |
 
 ---
 
 ## 📚 Currently Strengthening
 
-- Linux system administration
-- Bash scripting and automation
-- Terraform and Infrastructure as Code
-- Docker fundamentals
-- CI/CD pipeline implementation
-- AWS cloud operations
-- Cloud networking and security
+- Linux system administration and troubleshooting.
+- Bash scripting and operational automation.
+- Terraform infrastructure management and reusable configurations.
+- AWS networking and security.
+- Docker and containerization.
+- CI/CD pipeline implementation.
+- Cloud monitoring, logging, and operational practices.
 
 ---
 
 ## 🎯 Career Focus
 
-I am currently targeting entry-level opportunities in:
+Interested in entry-level engineering roles involving:
 
-- Cloud Engineering
-- Cloud Support
-- Cloud Operations
-- Application Support Engineer
-- Junior DevOps
-- AWS Infrastructure
+- AWS Cloud Infrastructure
+- Cloud Support and Operations
+- Linux System Administration
+- Infrastructure Engineering
+- Junior DevOps Engineering
+- Application Support and Troubleshooting
 
-My primary focus is AWS Cloud and DevOps, with Application Support as a related entry-level path where I can apply my Linux, networking, AWS, troubleshooting, and scripting skills.
+My objective is to contribute to cloud infrastructure operations, automation, deployment, monitoring, and troubleshooting while developing strong engineering fundamentals.
 
 ---
 
-## 📫 Connect With Me
+## 📫 Let's Connect
 
 <p>
   💼 <strong>LinkedIn:</strong>
-  <a href="https://linkedin.com/in/sk-asif-raheman-09a250294/">
+  <a href="https://linkedin.com/in/sk-asif-raheman/">
     sk-asif-raheman
   </a>
 </p>
@@ -221,5 +247,5 @@ My primary focus is AWS Cloud and DevOps, with Application Support as a related 
 ---
 
 <p align="center">
-  <strong>Open to entry-level Cloud & DevOps opportunities.</strong>
+  <strong>Building practical cloud infrastructure. Automating operations. Solving real-world technical problems.</strong>
 </p>
